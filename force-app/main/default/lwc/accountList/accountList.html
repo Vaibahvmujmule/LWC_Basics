@@ -1,0 +1,27 @@
+<template>
+    <lightning-card title="Top 5 Accounts" icon-name="standard:account">
+        <template if:true={accounts}>
+            <lightning-datatable
+                key-field="Id"
+                data={accounts}
+                columns={columns}
+                hide-checkbox-column>
+            </lightning-datatable>
+        </template>
+
+        <template if:true={error}>
+            <div class="slds-p-around_small slds-text-color_error">
+                Error loading accounts
+            </div>
+        </template>
+        
+        <template if:false = {accounts}>
+            <div class="slds-p-around_small">
+                No accounts found.
+            </div>
+
+        </template>
+
+       
+    </lightning-card>
+</template>

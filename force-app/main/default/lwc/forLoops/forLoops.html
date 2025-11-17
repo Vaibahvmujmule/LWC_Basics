@@ -1,0 +1,9 @@
+<template>
+    <lightning-button label = "Show Numbers" onclick={handleShowNumbers}></lightning-button>
+  <template if:true={showNumbers}> 
+    <template for:each={numbers} for:item="number">
+       <span key={number} style="margin-right:10px;">{number}</span>
+    </template>
+    </template>
+
+</template>
